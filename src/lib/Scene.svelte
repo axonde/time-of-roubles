@@ -52,7 +52,7 @@
 		white-space: normal;
 	}
 	.text {
-		max-width: 380px;
+		max-width: 420px;
 		padding: 0 15px;
 		font: var(--font-text);
 	}

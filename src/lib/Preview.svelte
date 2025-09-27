@@ -28,6 +28,11 @@
 	}
 	.preview__title {
 		font-size: 50px;
+		white-space: pre;
+	}
+	.preview__text {
+		white-space: pre-wrap;
+		letter-spacing: 0.01em;
 	}
 	img {
 		height: 40vh;
